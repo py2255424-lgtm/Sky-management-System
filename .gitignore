@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+flight_system.db
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# System and IDE configurations
+.idea/
+.vscode/
+.gemini/
+.DS_Store
+Thumbs.db
